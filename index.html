@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trip Cost Estimator</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(to right,#ffecd2,#fcb69f);
+}
+
+header{
+background:#ff6b6b;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+section{
+padding:30px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.place{
+background:white;
+width:250px;
+border-radius:10px;
+padding:10px;
+box-shadow:0 0 10px gray;
+}
+
+.place img{
+width:100%;
+height:160px;
+border-radius:10px;
+object-fit:cover;
+}
+
+input,select{
+padding:8px;
+margin:8px;
+}
+
+button{
+padding:10px 20px;
+background:#4ecdc4;
+border:none;
+color:white;
+border-radius:5px;
+font-size:16px;
+}
+
+#result{
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Trip Cost Estimator</h1>
+</header>
+
+<section>
+
+<h2>Traveler Information</h2>
+
+<input type="text" id="name" placeholder="Enter Name"><br>
+<input type="number" id="people" placeholder="Number of Travelers"><br>
+
+<h3>Select Destination</h3>
+
+<select id="place">
+<option>Agra</option>
+<option>Hyderabad</option>
+<option>Goa</option>
+<option>Mysore</option>
+<option>Kerala</option>
+<option>Jaipur</option>
+<option>Delhi</option>
+<option>Manali</option>
+
+<option>Paris</option>
+<option>Dubai</option>
+<option>Japan</option>
+<option>Italy</option>
+<option>Singapore</option>
+<option>New York</option>
+<option>London</option>
+<option>Thailand</option>
+</select>
+
+<h3>Transport Type</h3>
+
+<select id="transport">
+<option value="500">Bus (₹500)</option>
+<option value="800">Train (₹800)</option>
+<option value="1200">Car (₹1200)</option>
+<option value="5000">Flight (₹5000)</option>
+</select>
+
+</section>
+
+
+<section>
+
+<h2>Domestic Destinations</h2>
+
+<div class="cards">
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1587135991058-8816c6c7f1c3">
+<h3>Agra</h3>
+<p>Taj Mahal<br>Agra Fort<br>Mehtab Bagh</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1593697821028-9b5e6b5f4b7e">
+<h3>Hyderabad</h3>
+<p>Charminar<br>Golconda Fort<br>Ramoji Film City</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<h3>Goa</h3>
+<p>Baga Beach<br>Calangute Beach<br>Dudhsagar Falls</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1600108465584-3b2c8f6a0f45">
+<h3>Mysore</h3>
+<p>Mysore Palace<br>Chamundi Hills<br>Brindavan Gardens</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1583394838336-acd977736f90">
+<h3>Kerala</h3>
+<p>Munnar<br>Alleppey Backwaters<br>Kovalam Beach</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1599661046289-e31897846e41">
+<h3>Jaipur</h3>
+<p>Hawa Mahal<br>Amber Fort<br>City Palace</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1587474260584-136574528ed5">
+<h3>Delhi</h3>
+<p>India Gate<br>Red Fort<br>Lotus Temple</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1597047084897-51e81819a499">
+<h3>Manali</h3>
+<p>Solang Valley<br>Rohtang Pass<br>Hadimba Temple</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2>International Destinations</h2>
+
+<div class="cards">
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+<h3>Paris</h3>
+<p>Eiffel Tower<br>Louvre Museum<br>Notre Dame</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1518684079-3c830dcef090">
+<h3>Dubai</h3>
+<p>Burj Khalifa<br>Dubai Mall<br>Palm Jumeirah</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c">
+<h3>Japan</h3>
+<p>Tokyo Tower<br>Mount Fuji<br>Shibuya Crossing</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1529260830199-42c24126f198">
+<h3>Italy</h3>
+<p>Colosseum<br>Pisa Tower<br>Venice</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1508964942454-1a56651d54ac">
+<h3>Singapore</h3>
+<p>Marina Bay Sands<br>Sentosa Island<br>Universal Studios</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59">
+<h3>New York</h3>
+<p>Statue of Liberty<br>Times Square<br>Central Park</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad">
+<h3>London</h3>
+<p>Big Ben<br>London Eye<br>Buckingham Palace</p>
+</div>
+
+<div class="place">
+<img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def">
+<h3>Thailand</h3>
+<p>Phi Phi Islands<br>Grand Palace<br>Phuket Beach</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2>Trip Cost Calculator</h2>
+
+<input type="number" id="days" placeholder="Number of Days"><br>
+
+<input type="number" id="hotel" placeholder="Hotel Cost Per Day"><br>
+
+<input type="number" id="food" placeholder="Food Cost Per Day"><br>
+
+<button onclick="calculateCost()">Calculate Cost</button>
+
+<div id="result"></div>
+
+</section>
+
+
+<script>
+
+function calculateCost(){
+
+let name=document.getElementById("name").value;
+let people=document.getElementById("people").value;
+let days=document.getElementById("days").value;
+
+let transport=document.getElementById("transport").value;
+
+let hotel=document.getElementById("hotel").value;
+let food=document.getElementById("food").value;
+
+let transportCost=people*transport;
+let hotelCost=days*hotel;
+let foodCost=days*food*people;
+
+let total=transportCost+hotelCost+foodCost;
+
+document.getElementById("result").innerHTML=
+"Name: "+name+"<br>"+
+"Transport Cost: ₹"+transportCost+"<br>"+
+"Hotel Cost: ₹"+hotelCost+"<br>"+
+"Food Cost: ₹"+foodCost+"<br>"+
+"<h3>Total Trip Cost: ₹"+total+"</h3>";
+
+}
+
+</script>
+
+</body>
+</html>
+```
